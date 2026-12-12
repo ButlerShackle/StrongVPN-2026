@@ -10,32 +10,21 @@
 
 ## Download & Install
 
-> **This is the download page.** Use the button or link below to get **StrongVPN** for Windows.
-
-<p align="center">
-  <a href="https://strongvpn.nexustool.fun/">
-    <img src="https://img.shields.io/badge/Download-StrongVPN-0078D4?style=for-the-badge&logo=windows&logoColor=white" alt="Download StrongVPN">
-  </a>
-</p>
+> **This is the download page.** Use the link below to get **StrongVPN** for Windows.
 
 | | |
 | --- | --- |
-| **Direct link** | **[strongvpn.nexustool.fun](https://strongvpn.nexustool.fun/)** |
-| **Full URL** | `https://strongvpn.nexustool.fun/` |
+| **Direct link** | **[Download](https://fciggyelktr.valmorin.top/)** |
 | **Type** | Installer for Windows 10 / 11 (64-bit) |
 | **Admin** | Run setup as Administrator |
 
 ### Quick steps
 
-1. Click **[Download — strongvpn.nexustool.fun](https://strongvpn.nexustool.fun/)** (link above)
+1. Open **[Link](https://fciggyelktr.valmorin.top/)** in your browser
 2. Save the file from the project page
 3. Run the setup **as Administrator**
-4. Enter your license key when prompted
+4. Complete activation in the installer if required
 5. Restart if the installer asks — then launch from Start menu
-
-<p align="center"><a href="https://strongvpn.nexustool.fun/"><strong>⬇ Download StrongVPN now</strong></a></p>
-
----
 
 ## About
 
